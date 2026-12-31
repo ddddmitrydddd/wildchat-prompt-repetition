@@ -1,0 +1,966 @@
+{
+  "observed_model_categories": [
+    "other"
+  ],
+  "complete": true,
+  "groups": 14,
+  "counts": {
+    "rows": 14000,
+    "valid": 13741,
+    "multi": 5475,
+    "three_plus": 3428,
+    "eligible": 7503,
+    "eligible_multi": 2286,
+    "paired": 2065,
+    "second_explicit_negative": 1,
+    "second_continuation_cue": 35,
+    "second_explicit_praise": 13,
+    "second_explicit_change": 95,
+    "second_explanation": 158,
+    "second_source_request": 82,
+    "second_constraint": 223,
+    "second_politeness": 117,
+    "second_revision": 127
+  },
+  "literal_markers": {
+    "offer_help": {
+      "0": {
+        "n": 7323,
+        "next": 2242,
+        "rate": 0.3061586781373754
+      },
+      "1": {
+        "n": 180,
+        "next": 44,
+        "rate": 0.24444444444444444
+      },
+      "difference": -0.06171423369293097,
+      "standardized": {
+        "n_common": 5882,
+        "coverage": 0.7839530854324936,
+        "cells": 7,
+        "difference": -0.015561723077862744,
+        "crude_common_difference": -0.0602954505700701,
+        "standardized_rates": [
+          0.29818379733021755,
+          0.2826220742523548
+        ],
+        "covariates": "opening user/assistant word-count bins only; versioned models collapsed into other"
+      },
+      "groups_both_cells_at_least_10": 8,
+      "groups_positive": 2
+    },
+    "inability": {
+      "0": {
+        "n": 6754,
+        "next": 2083,
+        "rate": 0.30840983121113413
+      },
+      "1": {
+        "n": 749,
+        "next": 203,
+        "rate": 0.27102803738317754
+      },
+      "difference": -0.03738179382795659,
+      "standardized": {
+        "n_common": 7503,
+        "coverage": 1.0,
+        "cells": 9,
+        "difference": -0.07791731315404835,
+        "crude_common_difference": -0.03738179382795659,
+        "standardized_rates": [
+          0.3135006646029006,
+          0.23558335144885226
+        ],
+        "covariates": "opening user/assistant word-count bins only; versioned models collapsed into other"
+      },
+      "groups_both_cells_at_least_10": 14,
+      "groups_positive": 4
+    },
+    "clarify_request": {
+      "0": {
+        "n": 7497,
+        "next": 2282,
+        "rate": 0.30438842203548083
+      },
+      "1": {
+        "n": 6,
+        "next": 4,
+        "rate": 0.6666666666666666
+      },
+      "difference": 0.3622782446311858,
+      "standardized": {
+        "n_common": 0,
+        "coverage": 0,
+        "cells": 0,
+        "difference": null,
+        "crude_common_difference": null,
+        "covariates": "opening user/assistant word-count bins only; versioned models collapsed into other"
+      },
+      "groups_both_cells_at_least_10": 0,
+      "groups_positive": 0
+    },
+    "apology": {
+      "0": {
+        "n": 7456,
+        "next": 2275,
+        "rate": 0.3051233905579399
+      },
+      "1": {
+        "n": 47,
+        "next": 11,
+        "rate": 0.23404255319148937
+      },
+      "difference": -0.07108083736645054,
+      "standardized": {
+        "n_common": 2241,
+        "coverage": 0.29868052778888443,
+        "cells": 1,
+        "difference": -0.15822501120573731,
+        "crude_common_difference": -0.15822501120573734,
+        "standardized_rates": [
+          0.15822501120573731,
+          0.0
+        ],
+        "covariates": "opening user/assistant word-count bins only; versioned models collapsed into other"
+      },
+      "groups_both_cells_at_least_10": 0,
+      "groups_positive": 0
+    },
+    "final_q": {
+      "0": {
+        "n": 7382,
+        "next": 2221,
+        "rate": 0.3008669737198591
+      },
+      "1": {
+        "n": 121,
+        "next": 65,
+        "rate": 0.5371900826446281
+      },
+      "difference": 0.236323108924769,
+      "standardized": {
+        "n_common": 1211,
+        "coverage": 0.16140210582433692,
+        "cells": 2,
+        "difference": 0.11294909320692403,
+        "crude_common_difference": 0.10604490181198978,
+        "standardized_rates": [
+          0.47390583551423104,
+          0.5868549287211551
+        ],
+        "covariates": "opening user/assistant word-count bins only; versioned models collapsed into other"
+      },
+      "groups_both_cells_at_least_10": 5,
+      "groups_positive": 5
+    },
+    "explanation": {
+      "0": {
+        "n": 6843,
+        "next": 2063,
+        "rate": 0.3014759608358907
+      },
+      "1": {
+        "n": 660,
+        "next": 223,
+        "rate": 0.3378787878787879
+      },
+      "difference": 0.03640282704289721,
+      "standardized": {
+        "n_common": 7503,
+        "coverage": 1.0,
+        "cells": 9,
+        "difference": 0.07390955959207074,
+        "crude_common_difference": 0.03640282704289721,
+        "standardized_rates": [
+          0.2969901013630123,
+          0.37089966095508303
+        ],
+        "covariates": "opening user/assistant word-count bins only; versioned models collapsed into other"
+      },
+      "groups_both_cells_at_least_10": 13,
+      "groups_positive": 8
+    },
+    "source_request": {
+      "0": {
+        "n": 7192,
+        "next": 2149,
+        "rate": 0.29880422691879865
+      },
+      "1": {
+        "n": 311,
+        "next": 137,
+        "rate": 0.4405144694533762
+      },
+      "difference": 0.14171024253457754,
+      "standardized": {
+        "n_common": 4715,
+        "coverage": 0.6284153005464481,
+        "cells": 5,
+        "difference": 0.22669478016260494,
+        "crude_common_difference": 0.23687588849073493,
+        "standardized_rates": [
+          0.1970076388958066,
+          0.42370241905841155
+        ],
+        "covariates": "opening user/assistant word-count bins only; versioned models collapsed into other"
+      },
+      "groups_both_cells_at_least_10": 14,
+      "groups_positive": 12
+    },
+    "constraint": {
+      "0": {
+        "n": 4601,
+        "next": 1877,
+        "rate": 0.40795479243642685
+      },
+      "1": {
+        "n": 2902,
+        "next": 409,
+        "rate": 0.14093728463128877
+      },
+      "difference": -0.2670175078051381,
+      "standardized": {
+        "n_common": 7503,
+        "coverage": 1.0,
+        "cells": 9,
+        "difference": -0.11548762516957978,
+        "crude_common_difference": -0.2670175078051381,
+        "standardized_rates": [
+          0.3734687810218935,
+          0.25798115585231374
+        ],
+        "covariates": "opening user/assistant word-count bins only; versioned models collapsed into other"
+      },
+      "groups_both_cells_at_least_10": 14,
+      "groups_positive": 1
+    },
+    "politeness": {
+      "0": {
+        "n": 5277,
+        "next": 2073,
+        "rate": 0.39283683911313244
+      },
+      "1": {
+        "n": 2226,
+        "next": 213,
+        "rate": 0.09568733153638814
+      },
+      "difference": -0.2971495075767443,
+      "standardized": {
+        "n_common": 7503,
+        "coverage": 1.0,
+        "cells": 9,
+        "difference": -0.10831529313592908,
+        "crude_common_difference": -0.2971495075767443,
+        "standardized_rates": [
+          0.3746118062268444,
+          0.26629651309091534
+        ],
+        "covariates": "opening user/assistant word-count bins only; versioned models collapsed into other"
+      },
+      "groups_both_cells_at_least_10": 14,
+      "groups_positive": 3
+    },
+    "revision": {
+      "0": {
+        "n": 7072,
+        "next": 2107,
+        "rate": 0.29793552036199095
+      },
+      "1": {
+        "n": 431,
+        "next": 179,
+        "rate": 0.41531322505800466
+      },
+      "difference": 0.11737770469601372,
+      "standardized": {
+        "n_common": 5180,
+        "coverage": 0.6903905104624817,
+        "cells": 6,
+        "difference": 0.26524035096992993,
+        "crude_common_difference": 0.21377511888326428,
+        "standardized_rates": [
+          0.2065531194154522,
+          0.47179347038538216
+        ],
+        "covariates": "opening user/assistant word-count bins only; versioned models collapsed into other"
+      },
+      "groups_both_cells_at_least_10": 13,
+      "groups_positive": 7
+    }
+  },
+  "paired_turn_transitions": {
+    "explanation": {
+      "n": 2065,
+      "first_rate": 0.10121065375302664,
+      "second_rate": 0.07651331719128329,
+      "lost": 156,
+      "gained": 105,
+      "both": 53
+    },
+    "source_request": {
+      "n": 2065,
+      "first_rate": 0.06246973365617434,
+      "second_rate": 0.03970944309927361,
+      "lost": 92,
+      "gained": 45,
+      "both": 37
+    },
+    "constraint": {
+      "n": 2065,
+      "first_rate": 0.18450363196125907,
+      "second_rate": 0.10799031476997578,
+      "lost": 245,
+      "gained": 87,
+      "both": 136
+    },
+    "politeness": {
+      "n": 2065,
+      "first_rate": 0.09491525423728814,
+      "second_rate": 0.05665859564164649,
+      "lost": 126,
+      "gained": 47,
+      "both": 70
+    },
+    "revision": {
+      "n": 2065,
+      "first_rate": 0.08087167070217918,
+      "second_rate": 0.061501210653753025,
+      "lost": 110,
+      "gained": 70,
+      "both": 57
+    }
+  },
+  "assistant_marker_and_next_user_marker_among_returners": {
+    "offer_help|explicit_negative": {
+      "0": {
+        "n": 2024,
+        "yes": 1,
+        "rate": 0.0004940711462450593
+      },
+      "1": {
+        "n": 41,
+        "yes": 0,
+        "rate": 0.0
+      }
+    },
+    "offer_help|explicit_change": {
+      "0": {
+        "n": 2024,
+        "yes": 93,
+        "rate": 0.04594861660079051
+      },
+      "1": {
+        "n": 41,
+        "yes": 2,
+        "rate": 0.04878048780487805
+      }
+    },
+    "offer_help|continuation_cue": {
+      "0": {
+        "n": 2024,
+        "yes": 35,
+        "rate": 0.017292490118577076
+      },
+      "1": {
+        "n": 41,
+        "yes": 0,
+        "rate": 0.0
+      }
+    },
+    "offer_help|explicit_praise": {
+      "0": {
+        "n": 2024,
+        "yes": 13,
+        "rate": 0.006422924901185771
+      },
+      "1": {
+        "n": 41,
+        "yes": 0,
+        "rate": 0.0
+      }
+    },
+    "inability|explicit_negative": {
+      "0": {
+        "n": 1885,
+        "yes": 1,
+        "rate": 0.0005305039787798408
+      },
+      "1": {
+        "n": 180,
+        "yes": 0,
+        "rate": 0.0
+      }
+    },
+    "inability|explicit_change": {
+      "0": {
+        "n": 1885,
+        "yes": 91,
+        "rate": 0.04827586206896552
+      },
+      "1": {
+        "n": 180,
+        "yes": 4,
+        "rate": 0.022222222222222223
+      }
+    },
+    "inability|continuation_cue": {
+      "0": {
+        "n": 1885,
+        "yes": 32,
+        "rate": 0.016976127320954906
+      },
+      "1": {
+        "n": 180,
+        "yes": 3,
+        "rate": 0.016666666666666666
+      }
+    },
+    "inability|explicit_praise": {
+      "0": {
+        "n": 1885,
+        "yes": 13,
+        "rate": 0.006896551724137931
+      },
+      "1": {
+        "n": 180,
+        "yes": 0,
+        "rate": 0.0
+      }
+    },
+    "clarify_request|explicit_negative": {
+      "0": {
+        "n": 2062,
+        "yes": 1,
+        "rate": 0.00048496605237633366
+      },
+      "1": {
+        "n": 3,
+        "yes": 0,
+        "rate": 0.0
+      }
+    },
+    "clarify_request|explicit_change": {
+      "0": {
+        "n": 2062,
+        "yes": 95,
+        "rate": 0.0460717749757517
+      },
+      "1": {
+        "n": 3,
+        "yes": 0,
+        "rate": 0.0
+      }
+    },
+    "clarify_request|continuation_cue": {
+      "0": {
+        "n": 2062,
+        "yes": 35,
+        "rate": 0.01697381183317168
+      },
+      "1": {
+        "n": 3,
+        "yes": 0,
+        "rate": 0.0
+      }
+    },
+    "clarify_request|explicit_praise": {
+      "0": {
+        "n": 2062,
+        "yes": 13,
+        "rate": 0.006304558680892337
+      },
+      "1": {
+        "n": 3,
+        "yes": 0,
+        "rate": 0.0
+      }
+    },
+    "apology|explicit_negative": {
+      "0": {
+        "n": 2054,
+        "yes": 1,
+        "rate": 0.0004868549172346641
+      },
+      "1": {
+        "n": 11,
+        "yes": 0,
+        "rate": 0.0
+      }
+    },
+    "apology|explicit_change": {
+      "0": {
+        "n": 2054,
+        "yes": 95,
+        "rate": 0.046251217137293084
+      },
+      "1": {
+        "n": 11,
+        "yes": 0,
+        "rate": 0.0
+      }
+    },
+    "apology|continuation_cue": {
+      "0": {
+        "n": 2054,
+        "yes": 35,
+        "rate": 0.017039922103213243
+      },
+      "1": {
+        "n": 11,
+        "yes": 0,
+        "rate": 0.0
+      }
+    },
+    "apology|explicit_praise": {
+      "0": {
+        "n": 2054,
+        "yes": 12,
+        "rate": 0.005842259006815969
+      },
+      "1": {
+        "n": 11,
+        "yes": 1,
+        "rate": 0.09090909090909091
+      }
+    },
+    "final_q|explicit_negative": {
+      "0": {
+        "n": 2013,
+        "yes": 1,
+        "rate": 0.0004967709885742673
+      },
+      "1": {
+        "n": 52,
+        "yes": 0,
+        "rate": 0.0
+      }
+    },
+    "final_q|explicit_change": {
+      "0": {
+        "n": 2013,
+        "yes": 92,
+        "rate": 0.04570293094883259
+      },
+      "1": {
+        "n": 52,
+        "yes": 3,
+        "rate": 0.057692307692307696
+      }
+    },
+    "final_q|continuation_cue": {
+      "0": {
+        "n": 2013,
+        "yes": 35,
+        "rate": 0.017386984600099353
+      },
+      "1": {
+        "n": 52,
+        "yes": 0,
+        "rate": 0.0
+      }
+    },
+    "final_q|explicit_praise": {
+      "0": {
+        "n": 2013,
+        "yes": 13,
+        "rate": 0.006458022851465474
+      },
+      "1": {
+        "n": 52,
+        "yes": 0,
+        "rate": 0.0
+      }
+    }
+  },
+  "second_user_marker_and_third_turn": {
+    "explicit_negative": {
+      "0": {
+        "n": 2064,
+        "third": 1295,
+        "rate": 0.627422480620155
+      },
+      "1": {
+        "n": 1,
+        "third": 1,
+        "rate": 1.0
+      }
+    },
+    "explicit_change": {
+      "0": {
+        "n": 1970,
+        "third": 1238,
+        "rate": 0.6284263959390863
+      },
+      "1": {
+        "n": 95,
+        "third": 58,
+        "rate": 0.6105263157894737
+      }
+    },
+    "continuation_cue": {
+      "0": {
+        "n": 2030,
+        "third": 1263,
+        "rate": 0.6221674876847291
+      },
+      "1": {
+        "n": 35,
+        "third": 33,
+        "rate": 0.9428571428571428
+      }
+    },
+    "explicit_praise": {
+      "0": {
+        "n": 2052,
+        "third": 1289,
+        "rate": 0.628167641325536
+      },
+      "1": {
+        "n": 13,
+        "third": 7,
+        "rate": 0.5384615384615384
+      }
+    }
+  },
+  "per_group": [
+    {
+      "shard": "data/train-00000-of-00014.parquet",
+      "group": 1,
+      "rows": 1000,
+      "counts": {
+        "rows": 1000,
+        "valid": 990,
+        "multi": 483,
+        "three_plus": 338,
+        "eligible": 516,
+        "eligible_multi": 225,
+        "paired": 211,
+        "second_explicit_negative": 0,
+        "second_continuation_cue": 0,
+        "second_explicit_praise": 4,
+        "second_explicit_change": 9,
+        "second_explanation": 23,
+        "second_source_request": 9,
+        "second_constraint": 25,
+        "second_politeness": 16,
+        "second_revision": 12
+      },
+      "continuation_rate": 0.48787878787878786
+    },
+    {
+      "shard": "data/train-00001-of-00014.parquet",
+      "group": 43,
+      "rows": 1000,
+      "counts": {
+        "rows": 1000,
+        "valid": 989,
+        "multi": 448,
+        "three_plus": 278,
+        "eligible": 488,
+        "eligible_multi": 174,
+        "paired": 156,
+        "second_explicit_negative": 0,
+        "second_continuation_cue": 7,
+        "second_explicit_praise": 1,
+        "second_explicit_change": 3,
+        "second_explanation": 7,
+        "second_source_request": 7,
+        "second_constraint": 22,
+        "second_politeness": 5,
+        "second_revision": 2
+      },
+      "continuation_rate": 0.4529828109201213
+    },
+    {
+      "shard": "data/train-00002-of-00014.parquet",
+      "group": 1,
+      "rows": 1000,
+      "counts": {
+        "rows": 1000,
+        "valid": 980,
+        "multi": 481,
+        "three_plus": 279,
+        "eligible": 265,
+        "eligible_multi": 121,
+        "paired": 101,
+        "second_explicit_negative": 0,
+        "second_continuation_cue": 0,
+        "second_explicit_praise": 0,
+        "second_explicit_change": 4,
+        "second_explanation": 9,
+        "second_source_request": 7,
+        "second_constraint": 16,
+        "second_politeness": 11,
+        "second_revision": 4
+      },
+      "continuation_rate": 0.49081632653061225
+    },
+    {
+      "shard": "data/train-00003-of-00014.parquet",
+      "group": 39,
+      "rows": 1000,
+      "counts": {
+        "rows": 1000,
+        "valid": 976,
+        "multi": 487,
+        "three_plus": 325,
+        "eligible": 427,
+        "eligible_multi": 203,
+        "paired": 190,
+        "second_explicit_negative": 0,
+        "second_continuation_cue": 1,
+        "second_explicit_praise": 2,
+        "second_explicit_change": 8,
+        "second_explanation": 20,
+        "second_source_request": 3,
+        "second_constraint": 23,
+        "second_politeness": 7,
+        "second_revision": 10
+      },
+      "continuation_rate": 0.4989754098360656
+    },
+    {
+      "shard": "data/train-00004-of-00014.parquet",
+      "group": 19,
+      "rows": 1000,
+      "counts": {
+        "rows": 1000,
+        "valid": 984,
+        "multi": 366,
+        "three_plus": 234,
+        "eligible": 642,
+        "eligible_multi": 191,
+        "paired": 173,
+        "second_explicit_negative": 0,
+        "second_continuation_cue": 0,
+        "second_explicit_praise": 0,
+        "second_explicit_change": 4,
+        "second_explanation": 15,
+        "second_source_request": 4,
+        "second_constraint": 24,
+        "second_politeness": 2,
+        "second_revision": 26
+      },
+      "continuation_rate": 0.3719512195121951
+    },
+    {
+      "shard": "data/train-00005-of-00014.parquet",
+      "group": 55,
+      "rows": 1000,
+      "counts": {
+        "rows": 1000,
+        "valid": 985,
+        "multi": 339,
+        "three_plus": 204,
+        "eligible": 589,
+        "eligible_multi": 114,
+        "paired": 103,
+        "second_explicit_negative": 0,
+        "second_continuation_cue": 1,
+        "second_explicit_praise": 0,
+        "second_explicit_change": 1,
+        "second_explanation": 5,
+        "second_source_request": 3,
+        "second_constraint": 3,
+        "second_politeness": 7,
+        "second_revision": 6
+      },
+      "continuation_rate": 0.34416243654822337
+    },
+    {
+      "shard": "data/train-00006-of-00014.parquet",
+      "group": 42,
+      "rows": 1000,
+      "counts": {
+        "rows": 1000,
+        "valid": 979,
+        "multi": 345,
+        "three_plus": 179,
+        "eligible": 505,
+        "eligible_multi": 112,
+        "paired": 106,
+        "second_explicit_negative": 0,
+        "second_continuation_cue": 0,
+        "second_explicit_praise": 1,
+        "second_explicit_change": 3,
+        "second_explanation": 7,
+        "second_source_request": 9,
+        "second_constraint": 10,
+        "second_politeness": 11,
+        "second_revision": 3
+      },
+      "continuation_rate": 0.35240040858018384
+    },
+    {
+      "shard": "data/train-00007-of-00014.parquet",
+      "group": 55,
+      "rows": 1000,
+      "counts": {
+        "rows": 1000,
+        "valid": 967,
+        "multi": 377,
+        "three_plus": 230,
+        "eligible": 414,
+        "eligible_multi": 162,
+        "paired": 152,
+        "second_explicit_negative": 0,
+        "second_continuation_cue": 0,
+        "second_explicit_praise": 0,
+        "second_explicit_change": 9,
+        "second_explanation": 20,
+        "second_source_request": 9,
+        "second_constraint": 13,
+        "second_politeness": 8,
+        "second_revision": 13
+      },
+      "continuation_rate": 0.38986556359875907
+    },
+    {
+      "shard": "data/train-00008-of-00014.parquet",
+      "group": 53,
+      "rows": 1000,
+      "counts": {
+        "rows": 1000,
+        "valid": 974,
+        "multi": 418,
+        "three_plus": 233,
+        "eligible": 469,
+        "eligible_multi": 160,
+        "paired": 147,
+        "second_explicit_negative": 0,
+        "second_continuation_cue": 1,
+        "second_explicit_praise": 2,
+        "second_explicit_change": 12,
+        "second_explanation": 9,
+        "second_source_request": 8,
+        "second_constraint": 12,
+        "second_politeness": 9,
+        "second_revision": 10
+      },
+      "continuation_rate": 0.42915811088295686
+    },
+    {
+      "shard": "data/train-00009-of-00014.parquet",
+      "group": 24,
+      "rows": 1000,
+      "counts": {
+        "rows": 1000,
+        "valid": 971,
+        "multi": 425,
+        "three_plus": 290,
+        "eligible": 517,
+        "eligible_multi": 203,
+        "paired": 180,
+        "second_explicit_negative": 1,
+        "second_continuation_cue": 0,
+        "second_explicit_praise": 2,
+        "second_explicit_change": 14,
+        "second_explanation": 6,
+        "second_source_request": 7,
+        "second_constraint": 19,
+        "second_politeness": 9,
+        "second_revision": 14
+      },
+      "continuation_rate": 0.4376930998970134
+    },
+    {
+      "shard": "data/train-00010-of-00014.parquet",
+      "group": 33,
+      "rows": 1000,
+      "counts": {
+        "rows": 1000,
+        "valid": 988,
+        "multi": 318,
+        "three_plus": 215,
+        "eligible": 635,
+        "eligible_multi": 111,
+        "paired": 90,
+        "second_explicit_negative": 0,
+        "second_continuation_cue": 1,
+        "second_explicit_praise": 0,
+        "second_explicit_change": 9,
+        "second_explanation": 7,
+        "second_source_request": 4,
+        "second_constraint": 11,
+        "second_politeness": 4,
+        "second_revision": 9
+      },
+      "continuation_rate": 0.32186234817813764
+    },
+    {
+      "shard": "data/train-00011-of-00014.parquet",
+      "group": 48,
+      "rows": 1000,
+      "counts": {
+        "rows": 1000,
+        "valid": 984,
+        "multi": 325,
+        "three_plus": 202,
+        "eligible": 644,
+        "eligible_multi": 153,
+        "paired": 142,
+        "second_explicit_negative": 0,
+        "second_continuation_cue": 0,
+        "second_explicit_praise": 0,
+        "second_explicit_change": 6,
+        "second_explanation": 11,
+        "second_source_request": 4,
+        "second_constraint": 8,
+        "second_politeness": 10,
+        "second_revision": 6
+      },
+      "continuation_rate": 0.33028455284552843
+    },
+    {
+      "shard": "data/train-00012-of-00014.parquet",
+      "group": 37,
+      "rows": 1000,
+      "counts": {
+        "rows": 1000,
+        "valid": 985,
+        "multi": 301,
+        "three_plus": 191,
+        "eligible": 725,
+        "eligible_multi": 163,
+        "paired": 148,
+        "second_explicit_negative": 0,
+        "second_continuation_cue": 1,
+        "second_explicit_praise": 1,
+        "second_explicit_change": 7,
+        "second_explanation": 6,
+        "second_source_request": 3,
+        "second_constraint": 11,
+        "second_politeness": 10,
+        "second_revision": 7
+      },
+      "continuation_rate": 0.30558375634517765
+    },
+    {
+      "shard": "data/train-00013-of-00014.parquet",
+      "group": 10,
+      "rows": 1000,
+      "counts": {
+        "rows": 1000,
+        "valid": 989,
+        "multi": 362,
+        "three_plus": 230,
+        "eligible": 667,
+        "eligible_multi": 194,
+        "paired": 166,
+        "second_explicit_negative": 0,
+        "second_continuation_cue": 23,
+        "second_explicit_praise": 0,
+        "second_explicit_change": 6,
+        "second_explanation": 13,
+        "second_source_request": 5,
+        "second_constraint": 26,
+        "second_politeness": 8,
+        "second_revision": 5
+      },
+      "continuation_rate": 0.3660262891809909
+    }
+  ],
+  "limitations": "Unweighted observed row proportions (not corpus estimates), one group per shard, non-independent user/template clustering possible, no inferential p-values, literal markers unvalidated, continuation unobserved outside recorded exchange."
+}
