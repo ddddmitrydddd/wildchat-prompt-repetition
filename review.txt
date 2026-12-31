@@ -1,0 +1,10 @@
+Review of 30 December 2026
+
+All 65 files listed in the earlier compendium manifest passed integrity checks.
+The verification used Python 3.12.16 with existing packages and a fresh output directory for extraction. It reused the pinned sampling frame. Both selected samples were read again from the source and compared as JSON. The replication selection used the archived discovery plan, which matched the rerun. A separate reread of the selected discovery diagnostic did not add observations.
+Matched results/discovery_audit.json
+Matched results/replication_audit.json
+Matched results/template_probe_high.json
+Matched results/template_probe_summary.json
+
+The two main summaries were regenerated offline and matched. All 25 software tests passed. Additional calculations appear in verification.txt. This is a computational rerun of the same data with the same extraction code. It supplies no external replication, independent human review or semantic validation. A fresh dependency installation was not assessed.
